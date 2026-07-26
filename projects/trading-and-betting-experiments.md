@@ -47,7 +47,4 @@ that doesn't matter, for long enough to get a real answer, and then
 correctly concluding "this doesn't work" instead of either quietly shelving
 it or talking yourself into believing a lucky streak — that part is the
 actual skill, and it's the part I'd want future me to remember when the next
-tempting idea comes along. No account details, balances, or positions are
-included here, and none are relevant to the conclusion anyway: the finding
-is about the absence of a statistical edge, not about how much money was or
-wasn't made on paper.
+tempting idea comes along.
