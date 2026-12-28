@@ -11,5 +11,4 @@ decided, what is next. This file is public; keep private details out.
   sessions named `project: task`, outcome written here before leaving,
   session archived when the task is done. Revisit an old idea in a new
   session that reads the notes, not by reviving the old chat.
-- **Next:** Merge this branch into `main` so new sessions pick the files up.
-  Consider the same three files in the other project repos.
+- **Next:** Consider the same three files in the other project repos.
